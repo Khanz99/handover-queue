@@ -1,0 +1,73 @@
+[
+  {
+    "name": "Assigned action and unnamed follow-up",
+    "expected": [
+      {
+        "title": "Check the filters",
+        "owner": "Lebo",
+        "dueDate": "2027-01-06"
+      },
+      {
+        "title": "Send the review link",
+        "owner": null,
+        "dueDate": null
+      }
+    ],
+    "actual": {
+      "summary": "Lebo will check filters by 2027-01-06",
+      "actions": [
+        {
+          "title": "Send review link",
+          "evidence": "Lebo will check the filters by 2027-01-06",
+          "owner": null,
+          "dueDate": "2027-01-06"
+        }
+      ],
+      "warnings": []
+    }
+  },
+  {
+    "name": "Completed, hypothetical, and real action",
+    "expected": [
+      {
+        "title": "Check the restore log",
+        "owner": null,
+        "dueDate": null
+      }
+    ],
+    "actual": {
+      "summary": "Reboot completed. Backup move scheduled for later. Next step: check restore log.",
+      "actions": [
+        {
+          "title": "Check restore log",
+          "evidence": "We agreed to check the restore log next",
+          "owner": null,
+          "dueDate": "next"
+        }
+      ],
+      "warnings": []
+    }
+  },
+  {
+    "name": "Corrected date and unassigned discussion",
+    "expected": [
+      {
+        "title": "Send the worksheet",
+        "owner": "Asha",
+        "dueDate": "2027-01-07"
+      }
+    ],
+    "actual": {
+      "summary": "Asha will send the worksheet on 2027-01-07.",
+      "actions": [
+        {
+          "title": "Send worksheet",
+          "evidence": "Asha will send the worksheet on 2027-01-07",
+          "owner": null,
+          "dueDate": "2027-01-07"
+        }
+      ],
+      "warnings": []
+    }
+  }
+]

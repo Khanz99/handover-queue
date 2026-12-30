@@ -1,0 +1,91 @@
+[
+  {
+    "name": "Assigned action and unnamed follow-up",
+    "expected": [
+      {
+        "title": "Check the filters",
+        "owner": "Lebo",
+        "dueDate": "2027-01-06"
+      },
+      {
+        "title": "Send the review link",
+        "owner": null,
+        "dueDate": null
+      }
+    ],
+    "actual": {
+      "summary": "Lebo will check filters and send review link are outstanding",
+      "actions": [
+        {
+          "title": "Lebo will check the filters by 2027-01-06.",
+          "evidence": "Lebo will check the filters by 2027-01-06.",
+          "owner": null,
+          "dueDate": "2027-01-06"
+        },
+        {
+          "title": "Send the review link;",
+          "evidence": "Send the review link;",
+          "owner": null,
+          "dueDate": null
+        }
+      ],
+      "warnings": []
+    }
+  },
+  {
+    "name": "Completed, hypothetical, and real action",
+    "expected": [
+      {
+        "title": "Check the restore log",
+        "owner": null,
+        "dueDate": null
+      }
+    ],
+    "actual": {
+      "summary": "Reboot completed; Nandi might move backup later; no deadline for restore log check.",
+      "actions": [
+        {
+          "title": "Reboot completed",
+          "evidence": "Reboot completed",
+          "owner": null,
+          "dueDate": null
+        },
+        {
+          "title": "Nandi might move the backup later",
+          "evidence": "Nandi might move the backup later",
+          "owner": null,
+          "dueDate": null
+        },
+        {
+          "title": "We agreed to check the restore log next",
+          "evidence": "We agreed to check the restore log next",
+          "owner": null,
+          "dueDate": null
+        }
+      ],
+      "warnings": []
+    }
+  },
+  {
+    "name": "Corrected date and unassigned discussion",
+    "expected": [
+      {
+        "title": "Send the worksheet",
+        "owner": "Asha",
+        "dueDate": "2027-01-07"
+      }
+    ],
+    "actual": {
+      "summary": "Worksheet sending is outstanding; quiz assignment is pending.",
+      "actions": [
+        {
+          "title": "Asha will send the worksheet on 2027-01-07, not on Tuesday.",
+          "evidence": "Asha will send the worksheet on 2027-01-07, not on Tuesday.",
+          "owner": "Asha",
+          "dueDate": "2027-01-07"
+        }
+      ],
+      "warnings": []
+    }
+  }
+]

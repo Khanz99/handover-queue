@@ -1,0 +1,5 @@
+[
+  {"name":"Assigned action and unnamed follow-up","note":"Lebo will check the filters by 2027-01-06. Send the review link; no owner or date agreed.","expected":[{"title":"Check the filters","owner":"Lebo","dueDate":"2027-01-06"},{"title":"Send the review link","owner":null,"dueDate":null}]},
+  {"name":"Completed, hypothetical, and real action","note":"Reboot completed. Nandi might move the backup later. We agreed to check the restore log next; no deadline.","expected":[{"title":"Check the restore log","owner":null,"dueDate":null}]},
+  {"name":"Corrected date and unassigned discussion","note":"Asha will send the worksheet on 2027-01-07, not on Tuesday. We discussed a quiz but didn't assign it.","expected":[{"title":"Send the worksheet","owner":"Asha","dueDate":"2027-01-07"}]}
+]
