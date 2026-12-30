@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Handover Queue · From notes to next steps</title><link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script></head>
+<body>
+<header class="top"><div class="branding"><div class="mark" aria-hidden="true">HQ</div><div><strong>Handover Queue</strong><p>From messy notes to clear next steps</p></div></div><span id="model" class="badge">Local AI · loading</span></header>
+<main>
+<section class="intro"><p class="eyebrow">YOUR LOCAL WORKSPACE</p><h1>What's next?</h1><p>Turn scattered handovers, study notes and project transcripts into a single action list. Review the AI suggestions before you save them.</p></section>
+<div class="stats" aria-label="Queue summary"><div><span>Open</span><b id="openCount">0</b></div><div><span>Due / overdue</span><b id="dueCount">0</b></div><div><span>Unscheduled</span><b id="unscheduledCount">0</b></div><div><span>Done</span><b id="doneCount">0</b></div></div>
+<div class="grid">
+<section class="card capture" aria-labelledby="captureTitle"><div class="heading"><span class="step">01</span><h2 id="captureTitle">Capture & review</h2></div><label for="project">Project or category</label><input id="project" maxlength="80" placeholder="e.g. Home lab, studies, work">
+<label for="note">Paste your notes</label><textarea id="note" maxlength="12000" rows="8" placeholder="Paste meeting notes, a transcript or a handover…"></textarea>
+<div class="row"><button id="extract">Extract action items</button><button class="secondary" id="example">Use sample</button></div>
+<p id="status" role="status" class="status"></p><p class="small">The notes go to your local model; the saved queue stays in this browser.</p>
+<div id="review" hidden><hr><h3>Summary</h3><p id="summary"></p><div id="warnings" role="status"></div><h3>Review suggestions</h3><p class="small">Check the source quote. Correct titles, owners, dates or priorities; deselect anything you don't want.</p><div id="drafts"></div><div class="row"><button id="save">Save selected actions</button><button id="addMissed" class="secondary">Add missed action</button></div></div>
+</section>
+<section class="card queue" aria-labelledby="queueTitle"><div class="heading"><span class="step">02</span><h2 id="queueTitle">Action queue</h2></div>
+<div class="filters" role="group" aria-label="Filter actions"><button class="filter current" data-filter="all" aria-pressed="true">Open</button><button class="filter" data-filter="due" aria-pressed="false">Due</button><button class="filter" data-filter="unscheduled" aria-pressed="false">Unscheduled</button><button class="filter" data-filter="done" aria-pressed="false">Done</button></div>
+<label class="sr-only" for="search">Search saved tasks</label><input id="search" type="search" placeholder="Search title, owner or project">
+<div id="tasks" aria-live="polite"></div><p id="empty" class="empty">No actions yet. Start with a note on the left.</p>
+<div class="row export-row"><button id="backup" class="secondary">Export JSON</button><label class="secondary file-label">Import JSON<input id="import" type="file" accept="application/json,.json" /></label></div>
+<p id="queueStatus" role="status" class="small"></p></section>
+</div>
+</main><footer>No accounts. No cloud database. AI suggestions are not commitments until you review them.</footer>
+<template id="draftTemplate"><div class="draft"><label class="checkbox"><input type="checkbox" checked> Keep this action</label><label>Action<input class="title" maxlength="220"></label><div class="pair"><label>Owner<input class="owner" maxlength="100" placeholder="Unassigned"></label><label>Due date or phrase<input class="dueDate" maxlength="100" placeholder="Unscheduled"></label></div><label>Priority<select class="priority"><option value="2">Normal</option><option value="1">High</option><option value="3">Low</option></select></label><blockquote class="evidence"></blockquote></div></template>
+</body></html>
